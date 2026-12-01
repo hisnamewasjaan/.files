@@ -14,7 +14,7 @@ help: ## This help.
 install: submodules essentials hooks ## Fetch submodules, install essential Homebrew packages, git hooks and run dotbot install script
 	./install
 
-# Check out the submodules (dotbot, ohmyzsh) at their pinned commits, also when cloned without --recurse-submodules
+# Check out the submodules (dotbot, ohmyzsh, security-audit skill) at their pinned commits, also when cloned without --recurse-submodules
 .PHONY: submodules
 submodules: ## Check out the git submodules at their pinned commits
 	git submodule update --init --recursive

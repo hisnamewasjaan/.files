@@ -7,7 +7,11 @@ The repository is public: never commit secrets, tokens, or machine-specific priv
 
 - [dotbot](https://github.com/anishathalye/dotbot) symlinks files into `$HOME`, configured in `install.conf.yaml`.
 - `make install` installs the Homebrew packages the dotfiles depend on (`macos/Brewfile.essentials`), then runs `./install`.
-- Submodules: `dotbot` and `zsh/ohmyzsh` (oh-my-zsh, plugins `vi-mode` and `dotenv` only).
+- Submodules:
+    - `dotbot`
+    - `zsh/ohmyzsh` (oh-my-zsh, plugins `vi-mode` and `dotenv` only)
+    - `vendor/security-audit-skill` (Cloudflare's agent-neutral skill, linked into `~/.claude/skills/`).
+      Review the upstream diff before committing a new submodule pointer.
 - The prompt is [starship](https://starship.rs/) (`starship/starship.toml`, nerd-font-symbols preset).
 - `claude/` holds the global Claude Code instructions and status line, linked into `~/.claude/`.
 

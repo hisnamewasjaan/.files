@@ -2,10 +2,11 @@
 
 Managed using [dotbot](https://github.com/anishathalye/dotbot)
 
-Keeps two git submodules:
+Keeps three git submodules:
 
 - [dotbot/](dotbot) - [dotbot](https://github.com/anishathalye/dotbot), runs the linking
 - [zsh/ohmyzsh/](zsh/ohmyzsh) - [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh)
+- [vendor/security-audit-skill/](vendor/security-audit-skill) - Cloudflare's [security-audit](https://github.com/cloudflare/security-audit-skill) agent skill
 
 ## Installation
 
@@ -21,7 +22,7 @@ make install
 
 ### `make install` runs these steps in order:
 
-1. `make submodules`: checks out the submodules (dotbot, oh-my-zsh), so `--recurse-submodules` is not needed.
+1. `make submodules`: checks out the submodules (dotbot, oh-my-zsh, security-audit skill), so `--recurse-submodules` is not needed.
 2. `make essentials`: installs the Homebrew packages the dotfiles depend on ([macos/Brewfile.essentials](macos/Brewfile.essentials)).
 3. `make hooks`: enables the git hooks in [.githooks](.githooks): shellcheck on staged shell scripts, and a Conventional Commits check on the commit message.
 4. `./install`: links the dotfiles into `$HOME` with dotbot.
@@ -89,7 +90,8 @@ Work repos in `~/dev/erst/` are not signed ([git/gitconfig-nine](git/gitconfig-n
 
 ## Oh My Zsh
 
-- update the submodules (ohmyzsh and dotbot) to the latest upstream version, then commit the new submodule commits
+- update the submodules (ohmyzsh, dotbot and the security-audit skill) to the latest upstream version, then commit the new submodule commits
+- the security-audit skill is instructions plus scripts your coding agent follows: review its diff before committing (`git diff --submodule=diff vendor/security-audit-skill`)
 
 ```shell
 make submodules-update
