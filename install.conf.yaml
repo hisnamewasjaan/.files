@@ -46,6 +46,8 @@
     ~/.claude/skills/design-doc: claude/skills/design-doc
     ~/.claude/skills/review: claude/skills/review
     ~/.claude/skills/hetzner-cloud: claude/skills/hetzner-cloud
+    # Third-party skill, pinned as a git submodule
+    ~/.claude/skills/security-audit: vendor/security-audit-skill/skills/security-audit
     ~/.ssh/github-hisnamewasjaan.pub: ssh/github-hisnamewasjaan.pub
     ~/.ssh/gitlab-erst.pub: ssh/gitlab-erst.pub
     ~/.ssh/allowed_signers: ssh/allowed_signers

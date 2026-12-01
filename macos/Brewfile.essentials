@@ -11,6 +11,8 @@ brew "starship"
 brew "atuin"
 # Shell script linter (`make lint` and .githooks/pre-commit)
 brew "shellcheck"
+# JavaScript runtime (validators of the security-audit agent skill in vendor/security-audit-skill)
+brew "node"
 # Display directories as trees (`tre` in functions/functions.sh)
 brew "tree"
 # Terminal emulator with Nerd Font symbols built in
