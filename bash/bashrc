@@ -2,3 +2,6 @@
 
 # Atuin shell history; needs bash-preexec or ble.sh to record commands
 command -v atuin >/dev/null && eval "$(atuin init bash)"
+
+# Vite+ (https://viteplus.dev): node/npm/pnpm shims on PATH, if installed
+[ -f "$HOME/.config/vite-plus/env" ] && . "$HOME/.config/vite-plus/env"
